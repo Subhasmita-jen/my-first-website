@@ -278,3 +278,142 @@ footer {
     }
 
 }
+/* Donor Registration Page */
+
+.registration-section {
+    background-color: #fff5f5;
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+
+.registration-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.registration-heading h1 {
+    font-size: 36px;
+    color: #c62828;
+    margin-bottom: 15px;
+}
+
+.registration-heading p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+.registration-form {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.registration-form h2 {
+    font-size: 21px;
+    color: #c62828;
+    margin: 25px 0 20px;
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 12px;
+}
+
+.registration-form h2:first-child {
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #c62828;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.consent-label {
+    display: flex !important;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: normal !important;
+    line-height: 1.6;
+}
+
+.consent-label input {
+    width: auto;
+    margin-top: 4px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #c62828;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #a51f1f;
+}
+
+.form-note {
+    text-align: center;
+    color: #777777;
+    font-size: 13px;
+    margin-top: 18px;
+    line-height: 1.5;
+}
+
+
+/* Mobile Responsive Registration Form */
+
+@media (max-width: 600px) {
+
+    .registration-form {
+        padding: 22px;
+    }
+
+    .registration-heading h1 {
+        font-size: 28px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+}
