@@ -1,0 +1,280 @@
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #292929;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c62828;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #c62828;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+}
+
+.login-btn {
+    color: #c62828;
+}
+
+.register-btn {
+    background-color: #c62828;
+    color: white;
+}
+
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 75px 7%;
+    background-color: #fff5f5;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.welcome-text {
+    color: #c62828;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #c62828;
+}
+
+.hero-description {
+    color: #666666;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 14px 23px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background-color: #c62828;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #c62828;
+    color: #c62828;
+}
+
+.primary-btn:hover,
+.register-btn:hover {
+    background-color: #a51f1f;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+    border-radius: 15px;
+}
+
+
+/* About Section */
+
+.about {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.about h2,
+.how-it-works h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #666666;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/* How It Works */
+
+.how-it-works {
+    background-color: #fff5f5;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.step-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 330px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.step-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    margin-bottom: 12px;
+    color: #c62828;
+}
+
+.step-card p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+
+/* Contact Section */
+
+.contact {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #666666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        margin: auto;
+    }
+
+}
